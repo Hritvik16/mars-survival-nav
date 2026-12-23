@@ -122,7 +122,7 @@ export async function loadSectorFromBinary(
   siteId: SiteId,
   solHour = 14.0
 ): Promise<SectorBuffers> {
-  const baseUrl = `/data/${siteId}`;
+  const baseUrl = `${import.meta.env.BASE_URL}data/${siteId}`;
   const manifestRes = await fetch(`${baseUrl}/manifest.json`, { cache: "no-store" });
   if (!manifestRes.ok) {
     throw new Error(`Failed to load manifest for ${siteId}`);

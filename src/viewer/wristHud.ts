@@ -42,7 +42,7 @@ const UNIT_SURFACE_POV: readonly SurfacePovInfo[] = [
   {
     piaId: 'PIA20168',
     missionCam: 'MSL Curiosity Mastcam — Bagnold Dunes Eolian Sand Ripples',
-    imgUrl: '/images/PIA20168.jpg',
+    imgUrl: import.meta.env.BASE_URL + 'images/PIA20168.jpg',
     surfaceHazardNote:
       'Unconsolidated fine basaltic drift (<100 TIU). High boot sinkage & rover wheel slip risk.',
     recommendedInstrumentIds: ['hammer_scoop', 'gpr_wand'],
@@ -50,7 +50,7 @@ const UNIT_SURFACE_POV: readonly SurfacePovInfo[] = [
   {
     piaId: 'PIA19912',
     missionCam: 'MSL Curiosity Mastcam — Cross-Bedded Sulfate Sandstone Strata',
-    imgUrl: '/images/PIA19912.jpg',
+    imgUrl: import.meta.env.BASE_URL + 'images/PIA19912.jpg',
     surfaceHazardNote:
       'Firm cross-bedded sulfate sandstone (240–300 TIU). Ancient water-deposited sedimentary benches.',
     recommendedInstrumentIds: ['core_drill', 'sherloc_pixl'],
@@ -58,7 +58,7 @@ const UNIT_SURFACE_POV: readonly SurfacePovInfo[] = [
   {
     piaId: 'PIA19307',
     missionCam: 'MSL Curiosity Mastcam — "Garden City" Cemented Boxwork Veins',
-    imgUrl: '/images/PIA19077.jpg',
+    imgUrl: import.meta.env.BASE_URL + 'images/PIA19077.jpg',
     surfaceHazardNote:
       'High-traction bedrock & intersecting mineral fracture ridges (>340 TIU) from ancient groundwater.',
     recommendedInstrumentIds: ['sherloc_pixl', 'hammer_scoop', 'seis_pack'],
@@ -66,7 +66,7 @@ const UNIT_SURFACE_POV: readonly SurfacePovInfo[] = [
   {
     piaId: 'PIA10907',
     missionCam: 'NASA Phoenix Lander SSI — Subsurface Water-Ice Table in Trench',
-    imgUrl: '/images/PIA10940.jpg',
+    imgUrl: import.meta.env.BASE_URL + 'images/PIA10940.jpg',
     surfaceHazardNote:
       'Shallow >80% pure water-ice table (<1.5m depth) beneath thin sublimation lag.',
     recommendedInstrumentIds: ['cryo_auger', 'gpr_wand'],
@@ -107,6 +107,7 @@ export class WristHudPanel {
     this.onRunScienceLoop = onRunScienceLoop;
 
     this.panel = document.createElement('div');
+    this.panel.id = 'wrist-panel';
     this.panel.style.cssText =
       'position:fixed;top:92px;right:12px;width:350px;max-height:calc(100vh - 148px);overflow-y:auto;font-family:monospace;font-size:11px;background:rgba(13,9,7,0.92);border:1px solid #ff9d5c;color:#ffdfc2;padding:10px 12px;box-sizing:border-box;pointer-events:auto;';
     document.body.appendChild(this.panel);

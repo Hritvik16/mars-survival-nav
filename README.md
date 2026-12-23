@@ -1,5 +1,7 @@
 # Mars Survival Nav
 
+**[Open the live demo](https://hritvik16.github.io/mars-survival-nav/)**
+
 **Hyperlocalized 4D Martian EVA Navigation & Science Operations System**
 2026 NASA Space Apps Challenge submission. Vite + TypeScript + three.js, no backend.
 

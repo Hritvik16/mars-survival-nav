@@ -49,10 +49,10 @@ const CARDINALS = ['N', 'NE', 'E', 'SE', 'S', 'SW', 'W', 'NW'] as const;
 // (sand, sulfate/clay, bedrock/boxwork, ice). File names are the PIA catalogue ids of the
 // files in public/images (note wristHud.ts labels classes 2 and 3 with different PIA ids).
 const UNIT_IMAGE_URLS = [
-  '/images/PIA20168.jpg',
-  '/images/PIA19912.jpg',
-  '/images/PIA19077.jpg',
-  '/images/PIA10940.jpg',
+  import.meta.env.BASE_URL + 'images/PIA20168.jpg',
+  import.meta.env.BASE_URL + 'images/PIA19912.jpg',
+  import.meta.env.BASE_URL + 'images/PIA19077.jpg',
+  import.meta.env.BASE_URL + 'images/PIA10940.jpg',
 ] as const;
 
 /**

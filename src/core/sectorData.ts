@@ -93,7 +93,7 @@ export const MARS_SITES: Record<SiteId, SiteMetadata> = {
     baseDatumMeters: -4500,
     habCol: 20,
     habRow: 64,
-    marsTrekTileUrl: '/images/trek_mount_sharp.jpg',
+    marsTrekTileUrl: import.meta.env.BASE_URL + 'images/trek_mount_sharp.jpg',
     waypoints: [
       {
         code: 'WP-1',
@@ -128,7 +128,7 @@ export const MARS_SITES: Record<SiteId, SiteMetadata> = {
     baseDatumMeters: -3800,
     habCol: 24,
     habRow: 64,
-    marsTrekTileUrl: '/images/trek_deuteronilus.jpg',
+    marsTrekTileUrl: import.meta.env.BASE_URL + 'images/trek_deuteronilus.jpg',
     waypoints: [
       {
         code: 'WP-1',
@@ -155,7 +155,7 @@ export const MARS_SITES: Record<SiteId, SiteMetadata> = {
     baseDatumMeters: -4200,
     habCol: 64,
     habRow: 64,
-    marsTrekTileUrl: '/images/trek_arcadia_ap1.jpg',
+    marsTrekTileUrl: import.meta.env.BASE_URL + 'images/trek_arcadia_ap1.jpg',
     waypoints: [
       {
         code: 'WP-1',
@@ -182,7 +182,7 @@ export const MARS_SITES: Record<SiteId, SiteMetadata> = {
     baseDatumMeters: -3600,
     habCol: 18,
     habRow: 100,
-    marsTrekTileUrl: '/images/trek_phlegra_pm1.jpg',
+    marsTrekTileUrl: import.meta.env.BASE_URL + 'images/trek_phlegra_pm1.jpg',
     waypoints: [
       {
         code: 'WP-1',

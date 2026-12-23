@@ -4,7 +4,20 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>mars-sandbox</title>
+    <title>Mars Survival Nav</title>
+    <meta name="description" content="A 3D route planner for astronauts on foot on Mars." />
+    <style>
+      /* On phones, keep the panel to the bottom so the terrain stays visible. */
+      @media (max-width: 700px) {
+        #wrist-panel {
+          top: auto !important;
+          bottom: 84px !important;
+          left: 12px !important;
+          width: auto !important;
+          max-height: 34vh !important;
+        }
+      }
+    </style>
   </head>
   <body>
     <div id="app"></div>
